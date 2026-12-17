@@ -1,0 +1,27 @@
+{
+  "name": "ジブンノコトバ｜大事なことばを自分のことばで説明",
+  "short_name": "ジブンノコトバ",
+  "description": "ことば：数学・理科・社会・国語・英語の大事なことば約50（それぞれに「入っているとよいキーワード」つき）と、自分で追加したことば。説明を書く：①ひとことで（〜とは〜のこと）②例をあげる ③たとえる（〜みたいなもの）④似たことばとのちがい。教",
+  "id": "/jibun-no-kotoba/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
